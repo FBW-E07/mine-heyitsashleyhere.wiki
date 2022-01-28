@@ -39,3 +39,4 @@
 7. [Use of Null and Undefined in JS](https://stackoverflow.com/questions/6604749/what-reason-is-there-to-use-null-instead-of-undefined-in-javascript)
 8. [JavaScript Classes](https://dmitripavlutin.com/javascript-classes-complete-guide/#41-instance-methods)
 9. [JavaScript Closures](https://dmitripavlutin.com/simple-explanation-of-javascript-closures/)
+10. [Bubbling and Capturing](https://javascript.info/bubbling-and-capturing)
