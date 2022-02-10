@@ -5,6 +5,8 @@
 1. [Examples of Animation Tools on Websites](https://yalantis.com/blog/web-animation-technologies-and-tools/)
 2. [Blender](https://www.blender.org/)
 3. [Javascript Game Foundations - Ten Essentials](https://codeincomplete.com/articles/javascript-game-foundations/)
+4. [WebP image file] (https://en.wikipedia.org/wiki/WebP)
+5. [SketchUP] - look in to their open library
 
 ## Tutorials:
 1. [Learn JavaScript by Building 7 Games](https://www.youtube.com/watch?v=lhNdUVh3qCc&t=3235s)
